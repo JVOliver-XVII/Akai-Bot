@@ -2,6 +2,9 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { Client, Collection, Events, GatewayIntentBits } = require("discord.js");
 const config = require("./config.json");
+const { initializeDatabase } = require("./database/db");
+
+initializeDatabase();
 
 const token = config.token;
 const client = new Client({

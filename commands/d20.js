@@ -16,7 +16,7 @@ module.exports = {
     const result = roll + modificador;
 
     const embed = new EmbedBuilder()
-      .setColor(0x0099ff)
+      .setColor(0x000000ff)
       .setTitle(`🎲 Resultado do D20`)
       .addFields(
         { name: "Rolagem do dado:", value: roll.toString() },
